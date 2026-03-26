@@ -2,29 +2,27 @@
 
 **$500 Bounty** | **Difficulty:** SENIOR | **[GoShip Challenge](https://www.goship.tech/challenges/life-tamagotchi)**
 
-## The Problem
+## The Challenge
 
-You track habits in spreadsheets. You set goals in January and forget them by February. Fitness apps guilt you with notifications you swipe away. Nothing sticks because nothing feels alive.
+Nobody sticks with self-improvement tools. The problem isn't tracking — it's caring.
 
-## What to Build
+Build a product that uses a Tamagotchi-style living creature to help people optimise any aspect of their life. The creature is connected to something real and reacts to it.
 
-A digital Tamagotchi that represents an aspect of your life — fitness, finances, relationships, learning, mental health. It thrives when you take care of it and withers when you neglect it. Not a game. A mirror.
+**What you connect it to is up to you.**
 
-### Requirements
-- Choose a life domain (fitness, finance, sleep, learning, social, or custom)
-- A living creature that visually reflects your real habits
-- Feed it with real actions (logged workouts, saved money, hours slept, pages read)
-- Visual evolution — creature grows, changes appearance, unlocks forms based on streaks
-- Decay — creature gets sad, sick, or dormant when neglected
-- Daily check-in with simple inputs (not a 20-field form)
-- Stats dashboard showing your real progress alongside creature health
+### Some ideas
+- A fitness Tamagotchi that thrives when you move and wilts when you sit all day
+- A savings creature that grows as your bank balance does
+- A sleep pet that gets energetic when you sleep well
+- A screen time monster that gets angrier the more you doom-scroll
+- A team health creature for engineering teams
+- Something nobody has thought of yet
 
-### Bonus
-- Multiple Tamagotchis for different life areas
-- Share your creature with friends
-- Creature personality that develops based on your patterns
-- Integration with Apple Health, Google Fit, or bank APIs
-- Graveyard for neglected creatures (with option to revive)
+### What we're judging
+- **Originality** of what you connect the Tamagotchi to
+- **How alive** the creature feels
+- **Whether it actually motivates** behavior change
+- Code quality and polish
 
 ### Prize Split
 - 1st place: $300 (60%)
@@ -41,6 +39,8 @@ claude
 
 Then tell Claude: *"Read the CLAUDE.md and help me build this."*
 
+Surprise us. The best submission will be something we didn't expect.
+
 ---
 
-*Part of the [GoShip Shipyard](https://www.goship.tech/challenges). Build it, get scored, win the bounty.*
+*[GoShip Shipyard](https://www.goship.tech/challenges) — Build it, get scored, win the bounty.*
